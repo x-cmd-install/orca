@@ -14,15 +14,15 @@ x install orca
 
 ## Code insight
 
-Total: **5,259,416** lines of code across **40313** files in the top 5 languages.
+Total: **5,342,360** lines of code across **40838** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 3,660,524 | 198,777 | 244,837 | 33602 |
-| Tsx | 782,605 | 22,574 | 31,883 | 5100 |
-| Json | 583,435 | 0 | 1 | 640 |
-| JavaScript | 143,931 | 5,822 | 7,794 | 931 |
-| Yaml | 35,198 | 112 | 7,570 | 40 |
+| TypeScript | 3,723,461 | 201,577 | 249,471 | 34038 |
+| Tsx | 798,827 | 23,086 | 32,795 | 5184 |
+| Json | 584,480 | 0 | 1 | 640 |
+| JavaScript | 144,048 | 5,887 | 7,813 | 934 |
+| Yaml | 35,466 | 120 | 7,616 | 42 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **5,259,416** lines of code across **40313** files in the top 5 languages
 ## Release
 
 - **Latest**: `v1.4.291` (2026-12-05)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-06
 - **Assets in release**: 27
 
 ## Popularity
 
-- **Stars**: 157,064 · **Forks**: 10,100 · **Open issues**: 16,198 · **Contributors**: 1,219
+- **Stars**: 158,848 · **Forks**: 10,249 · **Open issues**: 16,479 · **Contributors**: 1,237
 
 ## Totals (cumulative)
 
-- **Releases**: 1047 · **Merged PRs**: 27646 · **Open PRs**: 4511 · **Closed issues**: 9752 · **Open issues**: 6446 · **Commits**: 28422
+- **Releases**: 1047 · **Merged PRs**: 27919 · **Open PRs**: 4592 · **Closed issues**: 9932 · **Open issues**: 6547 · **Commits**: 28681
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 47 | 9181 | 2259 | 2800 | 3176 | 10843 |
-| last60d | 2026-10-06 | 77 | 15573 | 2978 | 4671 | 4328 | 18220 |
-| 90d | 2026-09-06 | 100 | 18279 | 3590 | 6027 | 5087 | 21335 |
-| last180d | 2026-06-08 | 100 | 23764 | 4473 | 9180 | 6400 | 29017 |
-| 360d | 2025-12-10 | 100 | 27638 | 4511 | 9752 | 6446 | 34835 |
-| last720d | 2024-12-15 | 100 | 27638 | 4511 | 9752 | 6446 | 28422 |
+| 30d | 2026-11-06 | 46 | 9171 | 2307 | 2907 | 3220 | 9194 |
+| last60d | 2026-10-07 | 77 | 15691 | 3026 | 4794 | 4406 | 17387 |
+| 90d | 2026-09-07 | 100 | 18459 | 3649 | 6161 | 5173 | 21120 |
+| last180d | 2026-06-09 | 100 | 23987 | 4554 | 9341 | 6503 | 28900 |
+| 360d | 2025-12-11 | 100 | 27911 | 4592 | 9932 | 6547 | 35182 |
+| last720d | 2024-12-16 | 100 | 27911 | 4592 | 9932 | 6547 | 28681 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for orca lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:15:16Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:00:17Z._
