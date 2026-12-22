@@ -14,15 +14,15 @@ x install orca
 
 ## Code insight
 
-Total: **6,649,263** lines of code across **47719** files in the top 5 languages.
+Total: **6,776,207** lines of code across **48467** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 4,789,796 | 239,409 | 320,905 | 40167 |
-| Tsx | 946,336 | 26,454 | 41,215 | 5955 |
-| Json | 664,868 | 0 | 1 | 652 |
-| JavaScript | 144,963 | 6,177 | 8,288 | 900 |
-| Yaml | 38,366 | 138 | 7,696 | 45 |
+| TypeScript | 4,902,954 | 242,812 | 327,654 | 40845 |
+| Tsx | 958,583 | 26,916 | 41,919 | 6017 |
+| Json | 665,615 | 0 | 1 | 655 |
+| JavaScript | 145,728 | 6,209 | 8,328 | 905 |
+| Yaml | 38,332 | 137 | 7,698 | 45 |
 
 ## Source
 
@@ -32,74 +32,75 @@ Total: **6,649,263** lines of code across **47719** files in the top 5 languages
 
 ## Release
 
-- **Latest**: `android-v0.0.81` (2026-12-19)
-- **Last commit**: 2026-12-20
-- **Assets in release**: 41
+- **Latest**: `v1.4.318` (2026-12-22)
+- **Last commit**: 2026-12-22
+- **Assets in release**: 42
 
 ## Popularity
 
-- **Stars**: 197,130 · **Forks**: 12,768 · **Open issues**: 22,752 · **Contributors**: 1,556
+- **Stars**: 203,163 · **Forks**: 13,178 · **Open issues**: 23,529 · **Contributors**: 1,605
 
 ## Totals (cumulative)
 
-- **Releases**: 1078 · **Merged PRs**: 34215 · **Open PRs**: 6324 · **Closed issues**: 14215 · **Open issues**: 8537 · **Commits**: 34811
+- **Releases**: 1083 · **Merged PRs**: 35065 · **Open PRs**: 6601 · **Closed issues**: 14697 · **Open issues**: 8832 · **Commits**: 35651
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 58 | 11655 | 3832 | 5765 | 4839 | 12797 |
-| last60d | 2026-10-21 | 96 | 19257 | 4676 | 7808 | 6261 | 22344 |
-| 90d | 2026-09-21 | 100 | 23691 | 5257 | 9680 | 7073 | 28895 |
-| last180d | 2026-06-23 | 100 | 29630 | 6250 | 13358 | 8461 | 36866 |
-| 360d | 2025-12-25 | 100 | 34198 | 6324 | 14215 | 8537 | 44476 |
-| last720d | 2024-12-30 | 100 | 34198 | 6324 | 14215 | 8537 | 34811 |
+| 30d | 2026-11-22 | 59 | 11944 | 4087 | 6000 | 4952 | 13852 |
+| last60d | 2026-10-23 | 100 | 19727 | 4944 | 8133 | 6501 | 23399 |
+| 90d | 2026-09-23 | 100 | 24371 | 5488 | 10059 | 7338 | 29950 |
+| last180d | 2026-06-25 | 100 | 30388 | 6519 | 13806 | 8746 | 37921 |
+| 360d | 2025-12-27 | 100 | 35048 | 6601 | 14697 | 8832 | 45531 |
+| last720d | 2025-01-01 | 100 | 35048 | 6601 | 14697 | 8832 | 35651 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [latest-arm64.yml](https://github.com/stablyai/orca/releases/download/v1.4.315/latest-arm64.yml) | 391 B | `other` |
-| [latest-linux-arm64.yml](https://github.com/stablyai/orca/releases/download/v1.4.315/latest-linux-arm64.yml) | 726 B | `native/linux/arm64` |
-| [latest-linux.yml](https://github.com/stablyai/orca/releases/download/v1.4.315/latest-linux.yml) | 713 B | `other` |
-| [latest-mac.yml](https://github.com/stablyai/orca/releases/download/v1.4.315/latest-mac.yml) | 867 B | `other` |
-| [latest.yml](https://github.com/stablyai/orca/releases/download/v1.4.315/latest.yml) | 379 B | `other` |
-| [Orca-1.4.315-arm64-mac.zip](https://github.com/stablyai/orca/releases/download/v1.4.315/Orca-1.4.315-arm64-mac.zip) | 272.2 MiB | `other` |
-| [Orca-1.4.315-arm64-mac.zip.blockmap](https://github.com/stablyai/orca/releases/download/v1.4.315/Orca-1.4.315-arm64-mac.zip.blockmap) | 288.7 KiB | `other` |
-| [Orca-1.4.315-mac.zip](https://github.com/stablyai/orca/releases/download/v1.4.315/Orca-1.4.315-mac.zip) | 279.6 MiB | `other` |
-| [Orca-1.4.315-mac.zip.blockmap](https://github.com/stablyai/orca/releases/download/v1.4.315/Orca-1.4.315-mac.zip.blockmap) | 297.0 KiB | `other` |
-| [orca-ide-1.4.315.aarch64.rpm](https://github.com/stablyai/orca/releases/download/v1.4.315/orca-ide-1.4.315.aarch64.rpm) | 166.8 MiB | `runtime/rpm/aarch64` |
-| [orca-ide-1.4.315.x86_64.rpm](https://github.com/stablyai/orca/releases/download/v1.4.315/orca-ide-1.4.315.x86_64.rpm) | 173.8 MiB | `runtime/rpm/x86_64` |
-| [orca-ide_1.4.315_amd64.deb](https://github.com/stablyai/orca/releases/download/v1.4.315/orca-ide_1.4.315_amd64.deb) | 202.1 MiB | `runtime/deb/amd64` |
-| [orca-ide_1.4.315_arm64.deb](https://github.com/stablyai/orca/releases/download/v1.4.315/orca-ide_1.4.315_arm64.deb) | 193.0 MiB | `runtime/deb/arm64` |
-| [orca-linux-arm64.AppImage](https://github.com/stablyai/orca/releases/download/v1.4.315/orca-linux-arm64.AppImage) | 273.7 MiB | `native/linux/arm64` |
-| [orca-linux.AppImage](https://github.com/stablyai/orca/releases/download/v1.4.315/orca-linux.AppImage) | 278.7 MiB | `other` |
-| [orca-macos-arm64.dmg](https://github.com/stablyai/orca/releases/download/v1.4.315/orca-macos-arm64.dmg) | 268.6 MiB | `native/darwin/arm64` |
-| [orca-macos-arm64.dmg.blockmap](https://github.com/stablyai/orca/releases/download/v1.4.315/orca-macos-arm64.dmg.blockmap) | 286.2 KiB | `native/darwin/arm64` |
-| [orca-macos-x64.dmg](https://github.com/stablyai/orca/releases/download/v1.4.315/orca-macos-x64.dmg) | 276.2 MiB | `native/darwin/x64` |
-| [orca-macos-x64.dmg.blockmap](https://github.com/stablyai/orca/releases/download/v1.4.315/orca-macos-x64.dmg.blockmap) | 295.1 KiB | `native/darwin/x64` |
-| [orca-runtime-darwin-arm64](https://github.com/stablyai/orca/releases/download/v1.4.315/orca-runtime-darwin-arm64) | 106.4 MiB | `native/darwin/arm64` |
-| [orca-runtime-darwin-arm64.sha256](https://github.com/stablyai/orca/releases/download/v1.4.315/orca-runtime-darwin-arm64.sha256) | 92 B | `native/darwin/arm64` |
-| [orca-runtime-darwin-x64](https://github.com/stablyai/orca/releases/download/v1.4.315/orca-runtime-darwin-x64) | 106.8 MiB | `native/darwin/x64` |
-| [orca-runtime-darwin-x64.sha256](https://github.com/stablyai/orca/releases/download/v1.4.315/orca-runtime-darwin-x64.sha256) | 90 B | `native/darwin/x64` |
-| [orca-runtime-linux-arm64](https://github.com/stablyai/orca/releases/download/v1.4.315/orca-runtime-linux-arm64) | 118.4 MiB | `native/linux/arm64` |
-| [orca-runtime-linux-arm64.sha256](https://github.com/stablyai/orca/releases/download/v1.4.315/orca-runtime-linux-arm64.sha256) | 91 B | `native/linux/arm64` |
-| [orca-runtime-linux-x64](https://github.com/stablyai/orca/releases/download/v1.4.315/orca-runtime-linux-x64) | 119.1 MiB | `other` |
-| [orca-runtime-linux-x64.sha256](https://github.com/stablyai/orca/releases/download/v1.4.315/orca-runtime-linux-x64.sha256) | 89 B | `other` |
-| [orca-runtime-win32-arm64.exe](https://github.com/stablyai/orca/releases/download/v1.4.315/orca-runtime-win32-arm64.exe) | 122.2 MiB | `native/win/arm64` |
-| [orca-runtime-win32-arm64.exe.sha256](https://github.com/stablyai/orca/releases/download/v1.4.315/orca-runtime-win32-arm64.exe.sha256) | 95 B | `native/win/arm64` |
-| [orca-runtime-win32-x64.exe](https://github.com/stablyai/orca/releases/download/v1.4.315/orca-runtime-win32-x64.exe) | 122.1 MiB | `native/win/x64` |
-| [orca-runtime-win32-x64.exe.sha256](https://github.com/stablyai/orca/releases/download/v1.4.315/orca-runtime-win32-x64.exe.sha256) | 93 B | `native/win/x64` |
-| [orca-server-linux-arm64.tar.gz](https://github.com/stablyai/orca/releases/download/v1.4.315/orca-server-linux-arm64.tar.gz) | 66.7 MiB | `native/linux/arm64` |
-| [orca-server-linux-x64.tar.gz](https://github.com/stablyai/orca/releases/download/v1.4.315/orca-server-linux-x64.tar.gz) | 67.0 MiB | `native/unknown` |
-| [orca-server-sha256sums.txt](https://github.com/stablyai/orca/releases/download/v1.4.315/orca-server-sha256sums.txt) | 192 B | `other` |
-| [orca-sourcemaps-v1.4.315.zip](https://github.com/stablyai/orca/releases/download/v1.4.315/orca-sourcemaps-v1.4.315.zip) | 35.6 MiB | `other` |
-| [orca-windows-setup-arm64.exe](https://github.com/stablyai/orca/releases/download/v1.4.315/orca-windows-setup-arm64.exe) | 207.6 MiB | `native/win/arm64` |
-| [orca-windows-setup-arm64.exe.blockmap](https://github.com/stablyai/orca/releases/download/v1.4.315/orca-windows-setup-arm64.exe.blockmap) | 221.0 KiB | `native/win/arm64` |
-| [orca-windows-setup.exe](https://github.com/stablyai/orca/releases/download/v1.4.315/orca-windows-setup.exe) | 213.0 MiB | `native/win/x64` |
-| [orca-windows-setup.exe.blockmap](https://github.com/stablyai/orca/releases/download/v1.4.315/orca-windows-setup.exe.blockmap) | 227.4 KiB | `native/win/x64` |
-| [stable-arm64.yml](https://github.com/stablyai/orca/releases/download/v1.4.315/stable-arm64.yml) | 391 B | `other` |
-| [stable.yml](https://github.com/stablyai/orca/releases/download/v1.4.315/stable.yml) | 379 B | `other` |
+| [latest-arm64.yml](https://github.com/stablyai/orca/releases/download/v1.4.318/latest-arm64.yml) | 391 B | `other` |
+| [latest-linux-arm64.yml](https://github.com/stablyai/orca/releases/download/v1.4.318/latest-linux-arm64.yml) | 726 B | `native/linux/arm64` |
+| [latest-linux.yml](https://github.com/stablyai/orca/releases/download/v1.4.318/latest-linux.yml) | 713 B | `other` |
+| [latest-mac.yml](https://github.com/stablyai/orca/releases/download/v1.4.318/latest-mac.yml) | 867 B | `other` |
+| [latest.yml](https://github.com/stablyai/orca/releases/download/v1.4.318/latest.yml) | 379 B | `other` |
+| [Orca-1.4.318-arm64-mac.zip](https://github.com/stablyai/orca/releases/download/v1.4.318/Orca-1.4.318-arm64-mac.zip) | 322.7 MiB | `other` |
+| [Orca-1.4.318-arm64-mac.zip.blockmap](https://github.com/stablyai/orca/releases/download/v1.4.318/Orca-1.4.318-arm64-mac.zip.blockmap) | 341.7 KiB | `other` |
+| [Orca-1.4.318-mac.zip](https://github.com/stablyai/orca/releases/download/v1.4.318/Orca-1.4.318-mac.zip) | 331.6 MiB | `other` |
+| [Orca-1.4.318-mac.zip.blockmap](https://github.com/stablyai/orca/releases/download/v1.4.318/Orca-1.4.318-mac.zip.blockmap) | 353.5 KiB | `other` |
+| [orca-chat-history-rail.gif](https://github.com/stablyai/orca/releases/download/v1.4.318/orca-chat-history-rail.gif) | 1.9 MiB | `other` |
+| [orca-chat-history-rail.mp4](https://github.com/stablyai/orca/releases/download/v1.4.318/orca-chat-history-rail.mp4) | 1.1 MiB | `other` |
+| [orca-ide-1.4.318.aarch64.rpm](https://github.com/stablyai/orca/releases/download/v1.4.318/orca-ide-1.4.318.aarch64.rpm) | 208.0 MiB | `runtime/rpm/aarch64` |
+| [orca-ide-1.4.318.x86_64.rpm](https://github.com/stablyai/orca/releases/download/v1.4.318/orca-ide-1.4.318.x86_64.rpm) | 219.2 MiB | `runtime/rpm/x86_64` |
+| [orca-ide_1.4.318_amd64.deb](https://github.com/stablyai/orca/releases/download/v1.4.318/orca-ide_1.4.318_amd64.deb) | 252.8 MiB | `runtime/deb/amd64` |
+| [orca-ide_1.4.318_arm64.deb](https://github.com/stablyai/orca/releases/download/v1.4.318/orca-ide_1.4.318_arm64.deb) | 239.8 MiB | `runtime/deb/arm64` |
+| [orca-linux-arm64.AppImage](https://github.com/stablyai/orca/releases/download/v1.4.318/orca-linux-arm64.AppImage) | 329.0 MiB | `native/linux/arm64` |
+| [orca-linux.AppImage](https://github.com/stablyai/orca/releases/download/v1.4.318/orca-linux.AppImage) | 335.9 MiB | `other` |
+| [orca-macos-arm64.dmg](https://github.com/stablyai/orca/releases/download/v1.4.318/orca-macos-arm64.dmg) | 318.5 MiB | `native/darwin/arm64` |
+| [orca-macos-arm64.dmg.blockmap](https://github.com/stablyai/orca/releases/download/v1.4.318/orca-macos-arm64.dmg.blockmap) | 340.1 KiB | `native/darwin/arm64` |
+| [orca-macos-x64.dmg](https://github.com/stablyai/orca/releases/download/v1.4.318/orca-macos-x64.dmg) | 328.0 MiB | `native/darwin/x64` |
+| [orca-macos-x64.dmg.blockmap](https://github.com/stablyai/orca/releases/download/v1.4.318/orca-macos-x64.dmg.blockmap) | 351.0 KiB | `native/darwin/x64` |
+| [orca-mobile-page-sourcemaps-v1.4.318.zip](https://github.com/stablyai/orca/releases/download/v1.4.318/orca-mobile-page-sourcemaps-v1.4.318.zip) | 5.7 MiB | `other` |
+| [orca-runtime-darwin-arm64](https://github.com/stablyai/orca/releases/download/v1.4.318/orca-runtime-darwin-arm64) | 107.1 MiB | `native/darwin/arm64` |
+| [orca-runtime-darwin-arm64.sha256](https://github.com/stablyai/orca/releases/download/v1.4.318/orca-runtime-darwin-arm64.sha256) | 92 B | `native/darwin/arm64` |
+| [orca-runtime-darwin-x64](https://github.com/stablyai/orca/releases/download/v1.4.318/orca-runtime-darwin-x64) | 107.4 MiB | `native/darwin/x64` |
+| [orca-runtime-darwin-x64.sha256](https://github.com/stablyai/orca/releases/download/v1.4.318/orca-runtime-darwin-x64.sha256) | 90 B | `native/darwin/x64` |
+| [orca-runtime-linux-arm64](https://github.com/stablyai/orca/releases/download/v1.4.318/orca-runtime-linux-arm64) | 119.1 MiB | `native/linux/arm64` |
+| [orca-runtime-linux-arm64.sha256](https://github.com/stablyai/orca/releases/download/v1.4.318/orca-runtime-linux-arm64.sha256) | 91 B | `native/linux/arm64` |
+| [orca-runtime-linux-x64](https://github.com/stablyai/orca/releases/download/v1.4.318/orca-runtime-linux-x64) | 119.6 MiB | `other` |
+| [orca-runtime-linux-x64.sha256](https://github.com/stablyai/orca/releases/download/v1.4.318/orca-runtime-linux-x64.sha256) | 89 B | `other` |
+| [orca-runtime-win32-x64.exe](https://github.com/stablyai/orca/releases/download/v1.4.318/orca-runtime-win32-x64.exe) | 122.7 MiB | `native/win/x64` |
+| [orca-runtime-win32-x64.exe.sha256](https://github.com/stablyai/orca/releases/download/v1.4.318/orca-runtime-win32-x64.exe.sha256) | 93 B | `native/win/x64` |
+| [orca-server-linux-arm64.tar.gz](https://github.com/stablyai/orca/releases/download/v1.4.318/orca-server-linux-arm64.tar.gz) | 67.0 MiB | `native/linux/arm64` |
+| [orca-server-linux-x64.tar.gz](https://github.com/stablyai/orca/releases/download/v1.4.318/orca-server-linux-x64.tar.gz) | 67.3 MiB | `native/unknown` |
+| [orca-server-sha256sums.txt](https://github.com/stablyai/orca/releases/download/v1.4.318/orca-server-sha256sums.txt) | 192 B | `other` |
+| [orca-sourcemaps-v1.4.318.zip](https://github.com/stablyai/orca/releases/download/v1.4.318/orca-sourcemaps-v1.4.318.zip) | 36.1 MiB | `other` |
+| [orca-windows-setup-arm64.exe](https://github.com/stablyai/orca/releases/download/v1.4.318/orca-windows-setup-arm64.exe) | 253.5 MiB | `native/win/arm64` |
+| [orca-windows-setup-arm64.exe.blockmap](https://github.com/stablyai/orca/releases/download/v1.4.318/orca-windows-setup-arm64.exe.blockmap) | 270.7 KiB | `native/win/arm64` |
+| [orca-windows-setup.exe](https://github.com/stablyai/orca/releases/download/v1.4.318/orca-windows-setup.exe) | 258.2 MiB | `native/win/x64` |
+| [orca-windows-setup.exe.blockmap](https://github.com/stablyai/orca/releases/download/v1.4.318/orca-windows-setup.exe.blockmap) | 274.9 KiB | `native/win/x64` |
+| [stable-arm64.yml](https://github.com/stablyai/orca/releases/download/v1.4.318/stable-arm64.yml) | 391 B | `other` |
+| [stable.yml](https://github.com/stablyai/orca/releases/download/v1.4.318/stable.yml) | 379 B | `other` |
 
 ## Improve this data
 
@@ -110,4 +111,4 @@ Install metadata for orca lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:32:16Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:33:14Z._
